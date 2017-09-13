@@ -1,6 +1,4 @@
-====== Avvio del programma ======
-
-===== Installazione =====
+## Installazione
 Non è necessaria l'installazione del programma, è sufficiente scaricare e scompattare il file scaricabile da questo sito nell'[[download|Area download]] in una cartella a piacere e seguire le seguenti istruzioni.
   - Scarica il file l'ultima versione del programma disponibile. Il file ha estensione .zip (cartella compressa).
   - Scompatta il file in una cartella a piacere. Sono necessari circa 45 MB (100 MB nelle versioni precedenti il 2006) di spazio libero su disco.
@@ -8,7 +6,7 @@ Non è necessaria l'installazione del programma, è sufficiente scaricare e scom
   - Se tutto va bene il programma, una volta avviato, aprirà Internet Explorer alla pagina di autenticazione.
   - Prendi nota dell'indirizzo impostato nella barra degli indirizzi.
 
-===== Utilizzo del programma =====
+## Utilizzo del programma
 Il programma è un'applicazione Web. Questo vuol dire che per utilizzarla occorre un browser per la navigazione Internet, come Microsoft Internet Explorer, Mozilla Firefox o Google Chrome.
 
 Per utilizzare il programma il browser si deve collegare al server che hai avviato sul tuo computer cliccando su avvia_server.bat (Server2Go.exe nelle vecchie versioni).
